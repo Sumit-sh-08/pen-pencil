@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign in &amp; view orders | Paper &amp; Pencil</title>
+    <meta
+      name="description"
+      content="Sign in securely with Google or an email code to see your Paper & Pencil orders, track deliveries and manage your account."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="config.js"></script>
+    <script defer src="accounts.js"></script>
+  </head>
+  <body class="login-page">
+    <div class="announcement">Little tools for big ideas.</div>
+    <header>
+      <a class="brand" href="index.html" aria-label="Paper and Pencil home">
+        <span class="brandmark" aria-hidden="true">P<span>&amp;</span>P</span>
+        <span>paper<span class="amp"> &amp; </span>pencil<span class="dot">.</span></span>
+      </a>
+      <a class="return-shop" href="index.html#shop" data-return>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+        <span>Back to shop</span>
+      </a>
+    </header>
+    <main class="account-panel">
+      <div class="account-copy">
+        <div id="loginActions">
+          <p class="eyebrow"><span></span> YOUR ACCOUNT</p>
+          <h1>Sign <em>in.</em></h1>
+          <p class="account-intro">
+            Sign in securely with your Gmail (Google) account or an email code to see your
+            previous purchases and track deliveries.
+          </p>
+          <a class="primary full" id="signIn" aria-describedby="accountHelp" hidden>
+            Sign in securely
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13" /></svg>
+          </a>
+          <p class="account-notice" id="accountNotice" role="status" hidden></p>
+          <p id="accountHelp" role="status">
+            You'll continue to Shopify's secure sign-in page, where you can use Google or get a
+            one-time email code. We never see or store your password.
+          </p>
+          <p class="first-visit">
+            <strong>New here?</strong> Your first sign-in creates your account. Use the same Gmail
+            address you used at checkout so your earlier purchases appear in your account.
+          </p>
+        </div>
+        <div id="accountLoading" role="status" hidden>
+          <p class="eyebrow"><span></span> YOUR ACCOUNT</p>
+          <h1>One <em>moment.</em></h1>
+          <p class="account-intro" id="loadingText">Checking your account…</p>
+        </div>
+        <div id="accountView" hidden>
+          <p class="eyebrow"><span></span> YOUR ACCOUNT</p>
+          <h1>Welcome <em>back.</em></h1>
+          <p class="account-intro" id="accountWho"></p>
+          <div class="account-actions">
+            <a class="primary" href="index.html#shop">Continue shopping</a>
+            <button class="secondary" id="signOut" type="button">Sign out</button>
+          </div>
+          <h2 class="orders-title">Previous purchases</h2>
+          <p id="ordersStatus" role="status"></p>
+          <div id="orders" class="orders"></div>
+          <button class="secondary full" id="ordersMore" type="button" hidden>
+            Load older orders
+          </button>
+        </div>
+        <p id="unavailable" role="status" hidden>
+          Sign-in is unavailable in this preview. You can still browse the collection.
+        </p>
+        <noscript>Enable JavaScript to open your account.</noscript>
+      </div>
+      <div class="account-photo" aria-hidden="true"></div>
+    </main>
+  </body>
+</html>
